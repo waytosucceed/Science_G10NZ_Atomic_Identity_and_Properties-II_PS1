@@ -1,0 +1,107 @@
+{
+  "heading": "Atomic Identity and Properties (Part: 2)",
+  "topics": [
+    {
+      "heading": "Atomic Identity and Properties (Part: 2)",
+      "questions": [
+    
+{
+  "questionNo": 1,
+  "section": "short",
+  "marks": 3,
+  "question": ["For the isotopes of hydrogen, tabulate the three sub-atomic particles present in each.<br><table border='1' cellpadding='5' style='border-collapse:collapse;text-align:center'><tr><th>Isotope of hydrogen</th><th>Symbol</th><th>Proton</th><th>Neutron</th><th>Electron</th></tr><tr><td>______</td><td>______</td><td>______</td><td>______</td><td>______</td></tr><tr><td>______</td><td>______</td><td>______</td><td>______</td><td>______</td></tr><tr><td>______</td><td>______</td><td>______</td><td>______</td><td>______</td></tr></table>"],
+  "input": ["","","","","","","","","","","","","","",""],
+  "answer": ["Protium","H","1","0","1","Deuterium","D","1","1","1","Tritium","T","1","2","1"]
+},
+{
+  "questionNo": 2,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain the difference between isotopes and isobars. <br>Include one suitable example of each in your answer."],
+  "text_area": "",
+  "answer": ["<b>Isotopes:</b> Isotopes are atoms of the same element that have the same atomic number but different mass numbers.<br><b>Example:</b> Carbon-12 and Carbon-14 are isotopes because both have 6 protons but different numbers of neutrons.<br><br><b>Isobars:</b> Isobars are atoms of different elements that have the same mass number but different atomic numbers.<br><b>Example:</b> Carbon-14 and Nitrogen-14 are isobars because both have a mass number of 14 but different atomic numbers."]
+},
+{
+  "questionNo": 3,
+  "section": "short",
+  "marks": 3,
+  "question": ["Chlorine has two common isotopes:<br><img src = './assests/images/10.png' width = '30%' ><br>Do these isotopes have the same or different valency? <br>Give a reason for your answer."],
+  "text_area": "",
+  "answer": ["Chlorine-35 and chlorine-37 have the <b>same valency</b>.<br>This is because they have the same number of protons and electrons. Both have 7 electrons in their outer shell, so they have the same valency. The number of neutrons is different, but this does not affect their valency."]
+},
+{
+  "questionNo": 4,
+  "section": "short",
+  "marks": 2,
+  "question": ["Describe two uses of isotopes. <br>For each use, name a suitable isotope."],
+  "text_area": "",
+  "answer": ["<ol><li><b>Cobalt-60</b> is used to treat cancer using radiotherapy.</li><li><b>Iodine-131</b> is used to diagnose and treat goitre and other thyroid disorders.</li></ol>"]
+},
+{
+  "questionNo": 5,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain how cations and anions are formed. <br>Give one example of each."],
+  "text_area": "",
+  "answer": ["<b>Cation:</b> A cation is formed when an atom loses one or more electrons, giving it a positive charge.<br><b>Example:</b> A sodium atom loses one electron to form a sodium ion (Na<sup>+</sup>).<br><br><b>Anion:</b> An anion is formed when an atom gains one or more electrons, giving it a negative charge.<br><b>Example:</b> A chlorine atom gains one electron to form a chloride ion (Cl<sup>–</sup>)."]
+},
+{
+  "questionNo": 6,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain how sodium (Na) and chlorine (Cl) atoms form sodium chloride (NaCl). <br>In your answer, describe how electrons are transferred between the atoms and explain how the resulting ions form the compound."],
+  "text_area": "",
+  "answer": ["A sodium (Na) atom has one electron in its outer shell, while a chlorine (Cl) atom has seven. Sodium transfers its outer electron to chlorine.<br>Sodium loses one electron to form a positively charged sodium ion (Na<sup>+</sup>), while chlorine gains one electron to form a negatively charged chloride ion (Cl<sup>–</sup>).<br>The oppositely charged Na<sup>+</sup> and Cl<sup>–</sup> ions attract each other through <b>electrostatic attraction</b>, forming sodium chloride (NaCl), a compound."]
+},
+{
+  "questionNo": 7,
+  "section": "short",
+  "marks": 2,
+  "question": ["What is meant by the term valency?"],
+  "text_area": "",
+  "answer": ["<b>Valency</b> is the combining capacity of an atom. It is the number of electrons an atom loses, gains, or shares to form a stable outer electron shell."]
+},
+{
+  "questionNo": 8,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain how atoms can achieve a more stable electron arrangement by gaining, losing or sharing electrons. <br>Include one example for each method in your answer."],
+  "text_area": "",
+  "answer": ["Atoms can achieve a more stable electron arrangement by gaining, losing, or sharing electrons to fill their outer electron shell.<br><br><b>Gaining electrons:</b><br>A chlorine atom gains one electron to form a chloride ion (Cl<sup>–</sup>), giving it a full outer shell.<br><br><b>Losing electrons:</b><br>A sodium atom loses one electron to form a sodium ion (Na<sup>+</sup>), giving it a full outer shell.<br><br><b>Sharing electrons:</b><br>Two oxygen atoms share electrons to form an oxygen molecule (O<sub>2</sub>). This allows each oxygen atom to achieve a full outer electron shell."]
+},
+{
+  "questionNo": 9,
+  "section": "short",
+  "marks": 3,
+  "question": ["If bromine atom is available in the form of two isotopes:<br><img src = './assests/images/14.png' width = '30%' ><br>Calculate the average atomic mass of the bromine atom."],
+  "text_area": "",
+  "answer": ["The average atomic mass of bromine is calculated using the weighted average of its isotopes:<br><br>Average atomic mass = (79 × 50/100) + (81 × 50/100)<br>= (79/2) + (81/2)<br>= 160/2<br>= <b>80 u</b><br><br>So, the average atomic mass of bromine is approximately <b>80.0 u</b>."]
+},
+  {
+  "questionNo": 10,
+  "section": "long",
+  "marks": 5,
+  "question": ["Write the electron arrangement for each of the following atoms and ions:<ol><li>Sodium (Na): ______</li><li>Sodium ion (Na<sup>+</sup>): ______</li><li>Magnesium ion (Mg<sup>2+</sup>): ______</li><li>Chloride ion (Cl<sup>–</sup>): ______</li><li>Helium (He): ______</li></ol>"],
+  "input": ["","","","",""],
+  "answer": ["2, 8, 1","2, 8","2, 8","2, 8, 8","2"]
+},
+{
+  "questionNo": 11,
+  "section": "long",
+  "marks": 6,
+  "question": ["Study the atomic diagrams below.<br><img src = './assests/images/11.png' width = '40%' ><img src = './assests/images/12.png' width = '40%' ><br>For each diagram, determine the atomic number, mass number and valency, and identify the element or ion.<br><br><b>(A)</b><br>Atomic number = 12<br>Mass number = 24<br>Valency = 2<br>Element or Ion = Magnesium (Mg)<br><br><b>(B)</b><br>Atomic number = ______<br>Mass number = ______<br>Valency = ______<br>Element or Ion = ______<br><br><b>(C)</b><br>Atomic number = ______<br>Mass number = ______<br>Element or Ion = ______<br>Charge = ______<br><br><b>(D)</b><br>Atomic number = ______<br>Mass number = ______<br>Valency = ______<br>Element or Ion = ______<br><br><b>(E)</b><br>Atomic number = ______<br>Mass number = ______<br>Valency = ______<br>Element or Ion = ______<br><br><b>(F)</b><br>Atomic number = ______<br>Mass number = ______<br>Valency = ______<br>Element or Ion = ______<br><br><b>(G)</b><br>Atomic number = ______<br>Mass number = ______<br>Element or Ion = ______<br>Charge = ______"],
+  "input": ["","","","","","","","","","","","","","","","","","","","","","","",""],
+  "answer": ["11","23","1","Sodium (Na)","11","23","Sodium ion (Na<sup>+</sup>)","+1","1","1","1","Hydrogen (H)","16","32","2 or 4 or 6","Sulphur (S)","10","20","0","Neon (Ne)","9","19","Fluoride ion (F<sup>–</sup>)","–1"]
+},
+{
+  "questionNo": 12,
+  "section": "long",
+  "marks": 5,
+  "question": ["The average atomic mass of a sample of an element X is 16.2 u. <br>What are the percentage of isotopes <sup>16</sup>X and <sup>18</sup>X in the sample?"],
+  "text_area": "",
+  "answer": ["<b>Given:</b><br>Isotopes = <sup>16</sup>X and <sup>18</sup>X<br>Average atomic mass = 16.2 u<br>Let the fraction of <sup>16</sup>X = y,<br>So fraction of <sup>18</sup>X = 1 – y<br><br>Average atomic mass = (16 × y) + [18 × (1 – y)]<br>16.2 = 16y + 18 – 18y<br>16.2 – 18 = 16y – 18y<br>–1.8 = –2y<br>y = –1.8 / –2<br>y = 0.9<br><br>So fraction of <sup>16</sup>X = 0.9 = <b>90%</b><br><br>Fraction of <sup>18</sup>X = 1 – 0.9 = 0.1 = <b>10%</b>"]
+}
+      ]
+    }
+  ]
+}
